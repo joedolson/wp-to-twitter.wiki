@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [src/services/bluesky/post.php:166](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L166)
+- [src/services/bluesky/post.php:168](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L168)
 ```php
 apply_filters( 'wpt_do_bluesky_post', true, $auth, $id, $status['text'] )
 ```

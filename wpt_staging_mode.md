@@ -38,7 +38,7 @@ add_filter(
 apply_filters( 'wpt_staging_mode', false, $auth, $id, 'mastodon' )
 ```
 
-- [src/services/bluesky/post.php:145](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L145)
+- [src/services/bluesky/post.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L147)
 ```php
 apply_filters( 'wpt_staging_mode', false, $auth, $id, 'bluesky' )
 ```

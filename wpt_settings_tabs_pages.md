@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:247](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L247)
+- [src/wpt-functions.php:253](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L253)
 ```php
 apply_filters( 'wpt_settings_tabs_pages', $pages, $current )
 ```

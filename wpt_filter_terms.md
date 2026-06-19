@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:762](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L762)
+- [src/wp-to-twitter.php:763](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L763)
 ```php
 apply_filters( 'wpt_filter_terms', $continue, $args )
 ```

@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [src/wp-to-twitter.php:606](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L606)
+- [src/wp-to-twitter.php:607](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L607)
 ```php
 do_action( 'wpt_tweet_posted', $connection, $id )
 ```

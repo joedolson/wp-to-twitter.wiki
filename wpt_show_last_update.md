@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:291](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L291)
+- [src/wpt-functions.php:297](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L297)
 ```php
 apply_filters( 'wpt_show_last_update', true )
 ```
