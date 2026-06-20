@@ -33,7 +33,7 @@ add_filter(
 
 - [src/services/bluesky/post.php:191](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L191)
 ```php
-apply_filters( 'wpt_filter_bluesky_status', $status, $id, $auth )
+apply_filters( 'wpt_filter_bluesky_status', $status, $post_ID, $auth )
 ```
 
 

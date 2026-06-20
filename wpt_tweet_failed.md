@@ -8,7 +8,7 @@ add_action(
    'wpt_tweet_failed',
     function(
         object $connection,
-        int $id,
+        int $post_ID,
         string $error
     ) {
         // Your code here.
@@ -21,14 +21,14 @@ add_action(
 ## Parameters
 
 - *`object`* `$connection` The current OAuth connection.
-- *`int`* `$id` Post ID for status update.
+- *`int`* `$post_ID` Post ID for status update.
 - *`string`* `$error` Error message returned.
 
 ## Files
 
 - [src/wp-to-twitter.php:596](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L596)
 ```php
-do_action( 'wpt_tweet_failed', $connection, $id, $notice )
+do_action( 'wpt_tweet_failed', $connection, $post_ID, $notice )
 ```
 
 

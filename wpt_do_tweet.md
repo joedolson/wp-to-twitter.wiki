@@ -9,7 +9,7 @@ add_filter(
     function(
         bool $do_tweet,
         int|bool $auth,
-        int $id,
+        int $post_ID,
         string $twit
     ) {
         // Your code here.
@@ -24,7 +24,7 @@ add_filter(
 
 - *`bool`* `$do_tweet` Return false to cancel this Tweet.
 - *`int|bool`* `$auth` Author.
-- *`int`* `$id` Post ID.
+- *`int`* `$post_ID` Post ID.
 - *`string`* `$twit` Tweet text.
 
 ## Returns
@@ -35,7 +35,7 @@ add_filter(
 
 - [src/services/x/post.php:110](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/x/post.php#L110)
 ```php
-apply_filters( 'wpt_do_tweet', true, $auth, $id, $status['text'] )
+apply_filters( 'wpt_do_tweet', true, $auth, $post_ID, $status['text'] )
 ```
 
 

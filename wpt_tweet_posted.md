@@ -8,7 +8,7 @@ add_action(
    'wpt_tweet_posted',
     function(
         object $connection,
-        int $id
+        int $post_ID
     ) {
         // Your code here.
     },
@@ -20,13 +20,13 @@ add_action(
 ## Parameters
 
 - *`object`* `$connection` The current OAuth connection.
-- *`int`* `$id` Post ID for status update.
+- *`int`* `$post_ID` Post ID for status update.
 
 ## Files
 
 - [src/wp-to-twitter.php:607](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L607)
 ```php
-do_action( 'wpt_tweet_posted', $connection, $id )
+do_action( 'wpt_tweet_posted', $connection, $post_ID )
 ```
 
 
