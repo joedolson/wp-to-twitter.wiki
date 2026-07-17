@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [src/wp-to-twitter.php:1192](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1192)
+- [src/wp-to-twitter.php:1222](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1222)
 ```php
 do_action( 'wpt_insert_post', $_POST, $post_ID )
 ```
