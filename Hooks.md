@@ -63,6 +63,7 @@
 - [`wpt_tweet_failed`](wpt_tweet_failed) Executes an action after posting a status fails.
 - [`wpt_tweet_posted`](wpt_tweet_posted) Executes an action after a status is posted successfully.
 - [`wpt_tweet_this_edit`](wpt_tweet_this_edit) Filter whether a post defaults to send updates on edit.
+- [`wptt_shorten_link`](wptt_shorten_link) Filter the URL passed when running a test function.
 
 ## wpt-functions.php
 
@@ -72,7 +73,6 @@
 - [`wpt_settings_tabs_pages`](wpt_settings_tabs_pages) Filter the array of tabs representings settings pages.
 - [`wpt_show_last_update`](wpt_show_last_update) Disable the admin notice that shows the last sent update.
 - [`wpt_use_featured_image`](wpt_use_featured_image) Filter whether a post should use its featured image to post with a status update.
-- [`wptt_shorten_link`](wptt_shorten_link) Customize the URL shortening of a link in the link manager.
 
 ## wpt-rate-limiting.php
 

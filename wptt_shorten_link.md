@@ -1,5 +1,5 @@
 
-Customize the URL shortening of a link in the link manager.
+Filter the URL passed when running a test function.
 
 ## Auto-generated Example
 
@@ -7,13 +7,13 @@ Customize the URL shortening of a link in the link manager.
 add_filter(
    'wptt_shorten_link',
     function(
-        string $thispostlink,
-        string $thislinkname,
-        int $post_ID,
-        bool $test
+        string $testurl,
+        string $title,
+        int|bool $post_ID,
+        bool $testing
     ) {
         // Your code here.
-        return $thispostlink;
+        return $testurl;
     },
     10,
     4
@@ -22,10 +22,10 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$thispostlink` The passed bookmark link.
-- *`string`* `$thislinkname` The provided link title.
-- *`int`* `$post_ID` The post ID.
-- *`bool`* `$test` False because this is not a test cycle.
+- *`string`* `$testurl` Unshortened test URL.
+- *`string`* `$title` Title text to use for URL shortener.
+- *`int|bool`* `$post_ID` Post ID. Default false.
+- *`bool`* `$testing` In testing mode. Default true.
 
 ## Returns
 
@@ -33,9 +33,9 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:149](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L149)
+- [src/wp-to-twitter.php:1087](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1087)
 ```php
-apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
+apply_filters( 'wptt_shorten_link', $thispostlink, $thislinkname, false, 'link' )
 ```
 
 - [src/wpt-truncate.php:435](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L435)
@@ -43,9 +43,9 @@ apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
 apply_filters( 'wptt_shorten_link', $post['postLink'], $post['postTitle'], $post_ID, false )
 ```
 
-- [src/wp-to-twitter.php:1087](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1087)
+- [src/wpt-functions.php:149](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L149)
 ```php
-apply_filters( 'wptt_shorten_link', $thispostlink, $thislinkname, false, 'link' )
+apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
 ```
 
 

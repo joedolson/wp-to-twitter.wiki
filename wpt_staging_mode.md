@@ -38,14 +38,14 @@ add_filter(
 apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'bluesky' )
 ```
 
-- [src/services/mastodon/post.php:98](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/mastodon/post.php#L98)
-```php
-apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'mastodon' )
-```
-
 - [src/services/x/post.php:89](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/x/post.php#L89)
 ```php
 apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'x' )
+```
+
+- [src/services/mastodon/post.php:98](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/mastodon/post.php#L98)
+```php
+apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'mastodon' )
 ```
 
 

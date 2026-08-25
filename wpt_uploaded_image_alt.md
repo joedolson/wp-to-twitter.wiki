@@ -34,12 +34,12 @@ add_filter(
 apply_filters( 'wpt_uploaded_image_alt', $alt_text, $attachment )
 ```
 
-- [src/services/mastodon/post.php:49](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/mastodon/post.php#L49)
+- [src/services/x/class-wpt-twitteroauth.php:327](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/x/class-wpt-twitteroauth.php#L327)
 ```php
 apply_filters( 'wpt_uploaded_image_alt', $alt_text, $attachment )
 ```
 
-- [src/services/x/class-wpt-twitteroauth.php:327](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/x/class-wpt-twitteroauth.php#L327)
+- [src/services/mastodon/post.php:49](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/mastodon/post.php#L49)
 ```php
 apply_filters( 'wpt_uploaded_image_alt', $alt_text, $attachment )
 ```
