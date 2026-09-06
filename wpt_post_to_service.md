@@ -28,7 +28,7 @@ add_action(
 
 ## Files
 
-- [src/wp-to-twitter.php:1015](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1015)
+- [src/wp-to-twitter.php:1017](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1017)
 ```php
 do_action( 'wpt_post_to_service', $post_ID, $post_info, $template )
 ```

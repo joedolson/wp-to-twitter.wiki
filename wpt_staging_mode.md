@@ -33,9 +33,9 @@ add_filter(
 
 ## Files
 
-- [src/services/bluesky/post.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L147)
+- [src/services/mastodon/post.php:98](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/mastodon/post.php#L98)
 ```php
-apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'bluesky' )
+apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'mastodon' )
 ```
 
 - [src/services/x/post.php:89](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/x/post.php#L89)
@@ -43,9 +43,9 @@ apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'bluesky' )
 apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'x' )
 ```
 
-- [src/services/mastodon/post.php:98](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/mastodon/post.php#L98)
+- [src/services/bluesky/post.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/services/bluesky/post.php#L147)
 ```php
-apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'mastodon' )
+apply_filters( 'wpt_staging_mode', false, $auth, $post_ID, 'bluesky' )
 ```
 
 
