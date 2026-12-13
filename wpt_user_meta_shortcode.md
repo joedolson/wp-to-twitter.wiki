@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-truncate.php:626](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L626)
+- [src/wpt-truncate.php:624](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L624)
 ```php
 apply_filters( 'wpt_user_meta_shortcode', wp_strip_all_tags( get_user_meta( $auth_id, $field, true ) ), $auth_id, $field )
 ```

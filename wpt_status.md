@@ -24,12 +24,12 @@ add_filter(
 
 ## Files
 
-- [src/wpt-truncate.php:439](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L439)
+- [src/wpt-truncate.php:437](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L437)
 ```php
 apply_filters( 'wpt_status', $post['postTitle'], $post_ID, 'title' )
 ```
 
-- [src/wpt-truncate.php:444](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L444)
+- [src/wpt-truncate.php:442](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L442)
 ```php
 apply_filters( 'wpt_status', $post['postExcerpt'], $post_ID, 'post' )
 ```

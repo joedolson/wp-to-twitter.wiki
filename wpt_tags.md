@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-truncate.php:396](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L396)
+- [src/wpt-truncate.php:394](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L394)
 ```php
 apply_filters( 'wpt_tags', array( 'url', 'title', 'blog', 'post', 'category', 'categories', 'date', 'author', 'displayname', 'tags', 'modified', 'reference', 'account', '@', 'cat_desc', 'longurl' ) )
 ```

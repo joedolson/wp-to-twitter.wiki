@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:311](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L311)
+- [src/wp-to-twitter.php:309](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L309)
 ```php
 apply_filters( 'wpt_recent_tweet_threshold', 30 )
 ```

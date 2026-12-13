@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-shorteners.php:318](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L318)
+- [src/wp-to-twitter-shorteners.php:314](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L314)
 ```php
 apply_filters( 'wpt_store_urls', true, $post_ID, $url )
 ```

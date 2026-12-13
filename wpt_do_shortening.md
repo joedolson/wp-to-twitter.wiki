@@ -37,7 +37,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-shorteners.php:129](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L129)
+- [src/wp-to-twitter-shorteners.php:127](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L127)
 ```php
 apply_filters( 'wpt_do_shortening', false, $shortener, $url, $post_title, $post_ID, $testmode )
 ```

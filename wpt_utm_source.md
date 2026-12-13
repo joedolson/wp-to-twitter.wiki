@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-shorteners.php:94](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L94)
+- [src/wp-to-twitter-shorteners.php:92](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L92)
 ```php
 apply_filters( 'wpt_utm_source', 'twitter' )
 ```

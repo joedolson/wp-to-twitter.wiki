@@ -1,5 +1,5 @@
 
-Filter the URL passed when running a test function.
+Customize the URL shortening of a link in the link manager.
 
 ## Auto-generated Example
 
@@ -7,13 +7,13 @@ Filter the URL passed when running a test function.
 add_filter(
    'wptt_shorten_link',
     function(
-        string $testurl,
-        string $title,
+        string $thispostlink,
+        string $thislinkname,
         int|bool $post_ID,
         bool $testing
     ) {
         // Your code here.
-        return $testurl;
+        return $thispostlink;
     },
     10,
     4
@@ -22,8 +22,8 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$testurl` Unshortened test URL.
-- *`string`* `$title` Title text to use for URL shortener.
+- *`string`* `$thispostlink` The passed bookmark link.
+- *`string`* `$thislinkname` The provided link title.
 - *`int|bool`* `$post_ID` Post ID. Default false.
 - *`bool`* `$testing` In testing mode. Default true.
 
@@ -33,19 +33,19 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:1089](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1089)
-```php
-apply_filters( 'wptt_shorten_link', $thispostlink, $thislinkname, false, 'link' )
-```
-
-- [src/wpt-truncate.php:435](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L435)
+- [src/wpt-truncate.php:433](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L433)
 ```php
 apply_filters( 'wptt_shorten_link', $post['postLink'], $post['postTitle'], $post_ID, false )
 ```
 
-- [src/wpt-functions.php:149](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L149)
+- [src/wpt-functions.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L147)
 ```php
 apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
+```
+
+- [src/wp-to-twitter.php:1087](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1087)
+```php
+apply_filters( 'wptt_shorten_link', $thispostlink, $thislinkname, false, 'link' )
 ```
 
 

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/media.php:151](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/media.php#L151)
+- [src/includes/media.php:149](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/media.php#L149)
 ```php
 apply_filters( 'wpt_upload_media', $return, $post_ID )
 ```

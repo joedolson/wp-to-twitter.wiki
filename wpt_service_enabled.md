@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:356](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L356)
+- [src/wp-to-twitter.php:354](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L354)
 ```php
 apply_filters( 'wpt_service_enabled', $send_to, $post_ID, $service )
 ```

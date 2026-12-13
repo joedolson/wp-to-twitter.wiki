@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-shorteners.php:303](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L303)
+- [src/wp-to-twitter-shorteners.php:299](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L299)
 ```php
 apply_filters( 'wpt_store_url', $store_urls )
 ```

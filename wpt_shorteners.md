@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-shorteners.php:441](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L441)
+- [src/wp-to-twitter-shorteners.php:437](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L437)
 ```php
 apply_filters( 'wpt_shorteners', $shorteners, $shortener )
 ```

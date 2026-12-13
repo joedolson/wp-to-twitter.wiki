@@ -45,7 +45,7 @@ apply_filters( 'wpt_custom_truncate', $post_update, $update, $post_ID, $repost, 
 apply_filters( 'wpt_custom_truncate', $post_update, $update, $post_ID, $repost, 2 )
 ```
 
-- [src/wpt-truncate.php:318](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L318)
+- [src/wpt-truncate.php:316](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L316)
 ```php
 apply_filters( 'wpt_custom_truncate', $post_update, $update, $post_ID, $repost, 3 )
 ```

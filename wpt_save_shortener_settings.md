@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-shorteners.php:742](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L742)
+- [src/wp-to-twitter-shorteners.php:738](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-shorteners.php#L738)
 ```php
 apply_filters( 'wpt_save_shortener_settings', $message )
 ```
