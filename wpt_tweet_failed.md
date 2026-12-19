@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [src/wp-to-twitter.php:594](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L594)
+- [src/wp-to-twitter.php:597](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L597)
 ```php
 do_action( 'wpt_tweet_failed', $connection, $post_ID, $notice )
 ```

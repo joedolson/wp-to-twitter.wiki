@@ -36,6 +36,11 @@ add_filter(
 apply_filters( 'wpt_service_enabled', $send_to, $post_ID, $service )
 ```
 
+- [src/includes/ajax.php:173](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/ajax.php#L173)
+```php
+apply_filters( 'wpt_service_enabled', $enabled, $post_ID, $service )
+```
+
 
 
 [← All Hooks](Hooks)

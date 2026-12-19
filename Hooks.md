@@ -92,4 +92,4 @@
 - [`wpt_tags`](wpt_tags) Add a new template tag placeholder.
 - [`wpt_tweet_sentence`](wpt_tweet_sentence) Filter a template prior to parsing tags.
 - [`wpt_user_meta_shortcode`](wpt_user_meta_shortcode) Filter custom user meta. User meta tags are marked with `{{$field}}`.
-- [`wptt_shorten_link`](wptt_shorten_link) Customize the URL shortening of a link in the link manager.
+- [`wptt_shorten_link`](wptt_shorten_link) Filter the URL passed when running a test function.
