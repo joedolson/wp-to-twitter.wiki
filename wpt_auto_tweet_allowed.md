@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:1472](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1472)
+- [src/wp-to-twitter.php:1473](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1473)
 ```php
 apply_filters( 'wpt_auto_tweet_allowed', $return, $post_id )
 ```
