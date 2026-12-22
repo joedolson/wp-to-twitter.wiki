@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$message` Response after saving settings.
-- *`array`* `$post` POST data, unsanitized.
+- *`array`* `$post` POST data, unsanitized, after nonce verification.
 
 ## Files
 

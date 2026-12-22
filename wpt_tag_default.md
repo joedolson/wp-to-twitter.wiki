@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/post-info.php:243](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L243)
+- [src/includes/post-info.php:250](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L250)
 ```php
 apply_filters( 'wpt_tag_default', '#', $t_id )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/post-info.php:111](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L111)
+- [src/includes/post-info.php:118](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L118)
 ```php
 apply_filters( 'wpt_post_info', $values, $post_ID )
 ```

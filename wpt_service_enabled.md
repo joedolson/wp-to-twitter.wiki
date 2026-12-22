@@ -25,20 +25,16 @@ add_filter(
 - *`int`* `$post_ID` Post ID. False if checking globally.
 - *`string`* `$service` Service ID.
 
-## Returns
-
-`bool` 
-
 ## Files
+
+- [src/includes/ajax.php:174](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/ajax.php#L174)
+```php
+apply_filters( 'wpt_service_enabled', $enabled, $post_ID, $service )
+```
 
 - [src/wp-to-twitter.php:354](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L354)
 ```php
 apply_filters( 'wpt_service_enabled', $send_to, $post_ID, $service )
-```
-
-- [src/includes/ajax.php:173](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/ajax.php#L173)
-```php
-apply_filters( 'wpt_service_enabled', $enabled, $post_ID, $service )
 ```
 
 

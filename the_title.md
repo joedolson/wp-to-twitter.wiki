@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/post-info.php:90](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L90)
+- [src/includes/post-info.php:97](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L97)
 ```php
 apply_filters( 'the_title', wp_unslash( $thisposttitle ), $post_ID )
 ```

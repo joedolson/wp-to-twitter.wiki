@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/post-info.php:182](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L182)
+- [src/includes/post-info.php:189](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/post-info.php#L189)
 ```php
 apply_filters( 'wpt_hash_source', $tags, $post_ID )
 ```

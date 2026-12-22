@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`bool`* `$filter` True if this post should not have a status update sent.
-- *`array`* `$post` POST global.
+- *`array`* `$post` POST global, not sanitized, nonce checked.
 
 ## Returns
 
@@ -29,9 +29,9 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:942](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L942)
+- [src/wp-to-twitter.php:951](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L951)
 ```php
-apply_filters( 'wpt_filter_post_data', false, $_POST )
+apply_filters( 'wpt_filter_post_data', false, $post_data )
 ```
 
 

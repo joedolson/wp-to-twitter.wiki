@@ -1,7 +1,7 @@
 
-## class-wpt-twitteroauth.php
+## ajax.php
 
-- [`wpt_uploaded_image_alt`](wpt_uploaded_image_alt) Add alt attributes to uploaded images.
+- [`wpt_service_enabled`](wpt_service_enabled) Filter whether a given post should be sent to a specific service.
 
 ## media.php
 
@@ -33,6 +33,7 @@
 - [`wpt_filter_bluesky_status`](wpt_filter_bluesky_status) Filter status array for Bluesky.
 - [`wpt_filter_mastodon_status`](wpt_filter_mastodon_status) Filter status array for Mastodon.
 - [`wpt_staging_mode`](wpt_staging_mode) Turn on staging mode. Staging mode is automatically turned on if WPT_STAGING_MODE constant is defined.
+- [`wpt_uploaded_image_alt`](wpt_uploaded_image_alt) Add alt attributes to uploaded images.
 
 ## wp-to-twitter-manager.php
 
@@ -61,7 +62,6 @@
 - [`wpt_insert_post`](wpt_insert_post) Runs when post data is inserted.
 - [`wpt_post_to_service`](wpt_post_to_service) Execute an action when a status update is executed.
 - [`wpt_recent_tweet_threshold`](wpt_recent_tweet_threshold) Modify the expiration window for recent status updates.
-- [`wpt_service_enabled`](wpt_service_enabled) Filter whether a given post should be sent to a specific service.
 - [`wpt_should_block_status`](wpt_should_block_status) Apply filters against this post to determine whether it should be allowed to be sent.
 - [`wpt_tweet_failed`](wpt_tweet_failed) Executes an action after posting a status fails.
 - [`wpt_tweet_posted`](wpt_tweet_posted) Executes an action after a status is posted successfully.
@@ -75,6 +75,7 @@
 - [`wpt_settings_tabs_pages`](wpt_settings_tabs_pages) Filter the array of tabs representings settings pages.
 - [`wpt_show_last_update`](wpt_show_last_update) Disable the admin notice that shows the last sent update.
 - [`wpt_use_featured_image`](wpt_use_featured_image) Filter whether a post should use its featured image to post with a status update.
+- [`wptt_shorten_link`](wptt_shorten_link) Customize the URL shortening of a link in the link manager.
 
 ## wpt-rate-limiting.php
 
@@ -92,4 +93,3 @@
 - [`wpt_tags`](wpt_tags) Add a new template tag placeholder.
 - [`wpt_tweet_sentence`](wpt_tweet_sentence) Filter a template prior to parsing tags.
 - [`wpt_user_meta_shortcode`](wpt_user_meta_shortcode) Filter custom user meta. User meta tags are marked with `{{$field}}`.
-- [`wptt_shorten_link`](wptt_shorten_link) Filter the URL passed when running a test function.

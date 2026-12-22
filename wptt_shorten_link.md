@@ -1,5 +1,5 @@
 
-Filter the URL passed when running a test function.
+Customize the URL shortening of a link in the link manager.
 
 ## Auto-generated Example
 
@@ -7,13 +7,13 @@ Filter the URL passed when running a test function.
 add_filter(
    'wptt_shorten_link',
     function(
-        string $testurl,
-        string $title,
-        int|bool $post_ID,
-        bool $testing
+        string $thispostlink,
+        string $thislinkname,
+        int $post_ID,
+        bool $test
     ) {
         // Your code here.
-        return $testurl;
+        return $thispostlink;
     },
     10,
     4
@@ -22,10 +22,10 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$testurl` Unshortened test URL.
-- *`string`* `$title` Title text to use for URL shortener.
-- *`int|bool`* `$post_ID` Post ID. Default false.
-- *`bool`* `$testing` In testing mode. Default true.
+- *`string`* `$thispostlink` The passed bookmark link.
+- *`string`* `$thislinkname` The provided link title.
+- *`int`* `$post_ID` The post ID.
+- *`bool`* `$test` False because this is not a test cycle.
 
 ## Returns
 
@@ -33,19 +33,19 @@ add_filter(
 
 ## Files
 
+- [src/wpt-functions.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L147)
+```php
+apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
+```
+
 - [src/wpt-truncate.php:433](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L433)
 ```php
 apply_filters( 'wptt_shorten_link', $post['postLink'], $post['postTitle'], $post_ID, false )
 ```
 
-- [src/wp-to-twitter.php:1090](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1090)
+- [src/wp-to-twitter.php:1099](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1099)
 ```php
 apply_filters( 'wptt_shorten_link', $thispostlink, $thislinkname, false, 'link' )
-```
-
-- [src/wpt-functions.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L147)
-```php
-apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
 ```
 
 

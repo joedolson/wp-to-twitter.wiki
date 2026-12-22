@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:926](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L926)
+- [src/wp-to-twitter.php:935](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L935)
 ```php
 apply_filters( 'wpt_should_block_status', false, $post_info )
 ```

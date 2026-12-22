@@ -8,7 +8,7 @@ add_filter(
    'wpt_tweet_this_edit',
     function(
         string,
-        array $_POST,
+        array $post_data,
         int $post_ID
     ) {
         // Your code here.
@@ -22,7 +22,7 @@ add_filter(
 ## Parameters
 
 - `string` $post_this 'yes' or 'no'. Other variable names: `$post_this`
-- *`array`* `$_POST` POST global.
+- *`array`* `$post_data` POST global, not sanitized, nonce checked.
 - *`int`* `$post_ID` Post ID.
 
 ## Returns
@@ -31,9 +31,9 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:977](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L977)
+- [src/wp-to-twitter.php:986](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L986)
 ```php
-apply_filters( 'wpt_tweet_this_edit', $post_this, $_POST, $post_ID )
+apply_filters( 'wpt_tweet_this_edit', $post_this, $post_data, $post_ID )
 ```
 
 

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:748](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L748)
+- [src/wpt-functions.php:754](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L754)
 ```php
 apply_filters( 'wpt_use_featured_image', true, $post_ID )
 ```
