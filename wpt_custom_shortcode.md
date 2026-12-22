@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-truncate.php:586](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L586)
+- [src/wpt-truncate.php:589](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L589)
 ```php
 apply_filters( 'wpt_custom_shortcode', $value, $post_ID, $field )
 ```

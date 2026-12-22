@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:789](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L789)
+- [src/wpt-functions.php:870](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L870)
 ```php
 apply_filters( 'wpt_post_attachment', $attachment_id, $post_ID )
 ```

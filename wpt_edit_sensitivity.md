@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:725](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L725)
+- [src/wpt-functions.php:806](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L806)
 ```php
 apply_filters( 'wpt_edit_sensitivity', 10 )
 ```

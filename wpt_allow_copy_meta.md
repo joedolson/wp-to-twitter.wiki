@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:1055](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L1055)
+- [src/wpt-functions.php:1136](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L1136)
 ```php
 apply_filters( 'wpt_allow_copy_meta', false )
 ```

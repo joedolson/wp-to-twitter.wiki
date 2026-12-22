@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-truncate.php:529](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L529)
+- [src/wpt-truncate.php:532](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-truncate.php#L532)
 ```php
 apply_filters( 'wpt_custom_tag', '', $post_ID )
 ```

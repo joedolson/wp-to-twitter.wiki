@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [src/wpt-functions.php:147](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L147)
+- [src/wpt-functions.php:228](https://github.com/joedolson/wp-to-twitter/blob/master/src/wpt-functions.php#L228)
 ```php
 apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
 ```
