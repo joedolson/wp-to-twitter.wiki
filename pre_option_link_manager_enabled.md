@@ -16,12 +16,12 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-manager.php:440](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L440)
+- [src/wp-to-twitter-manager.php:447](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L447)
 ```php
 apply_filters( 'pre_option_link_manager_enabled', false )
 ```
 
-- [src/wp-to-twitter-manager.php:509](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L509)
+- [src/wp-to-twitter-manager.php:516](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L516)
 ```php
 apply_filters( 'pre_option_link_manager_enabled', false )
 ```
