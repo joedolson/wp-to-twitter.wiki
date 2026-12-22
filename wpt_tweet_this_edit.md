@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:986](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L986)
+- [src/wp-to-twitter.php:998](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L998)
 ```php
 apply_filters( 'wpt_tweet_this_edit', $post_this, $post_data, $post_ID )
 ```

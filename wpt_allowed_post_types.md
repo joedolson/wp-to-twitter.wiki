@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:1444](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1444)
+- [src/wp-to-twitter.php:1456](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1456)
 ```php
 apply_filters( 'wpt_allowed_post_types', $allowed_types, $post_type_settings )
 ```

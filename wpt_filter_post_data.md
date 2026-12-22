@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter.php:951](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L951)
+- [src/wp-to-twitter.php:963](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L963)
 ```php
 apply_filters( 'wpt_filter_post_data', false, $post_data )
 ```

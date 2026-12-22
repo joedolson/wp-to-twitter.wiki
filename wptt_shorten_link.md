@@ -43,7 +43,7 @@ apply_filters( 'wptt_shorten_link', $testurl, $title, false, true )
 apply_filters( 'wptt_shorten_link', $post['postLink'], $post['postTitle'], $post_ID, false )
 ```
 
-- [src/wp-to-twitter.php:1099](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1099)
+- [src/wp-to-twitter.php:1111](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter.php#L1111)
 ```php
 apply_filters( 'wptt_shorten_link', $thispostlink, $thislinkname, false, 'link' )
 ```

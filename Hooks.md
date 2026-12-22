@@ -60,6 +60,7 @@
 - [`wpt_filter_post_data`](wpt_filter_post_data) Return true to block this post based on POST data. Default false.
 - [`wpt_filter_terms`](wpt_filter_terms)
 - [`wpt_insert_post`](wpt_insert_post) Runs when post data is inserted.
+- [`wpt_override_block_status`](wpt_override_block_status) Filter to override the default send status for a post.
 - [`wpt_post_to_service`](wpt_post_to_service) Execute an action when a status update is executed.
 - [`wpt_recent_tweet_threshold`](wpt_recent_tweet_threshold) Modify the expiration window for recent status updates.
 - [`wpt_should_block_status`](wpt_should_block_status) Apply filters against this post to determine whether it should be allowed to be sent.
