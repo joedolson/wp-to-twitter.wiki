@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-manager.php:281](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L281)
+- [src/wp-to-twitter-manager.php:284](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L284)
 ```php
 apply_filters( 'wpt_settings', $message, $_POST )
 ```

@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/ajax.php:174](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/ajax.php#L174)
+- [src/includes/ajax.php:188](https://github.com/joedolson/wp-to-twitter/blob/master/src/includes/ajax.php#L188)
 ```php
 apply_filters( 'wpt_service_enabled', $enabled, $post_ID, $service )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-to-twitter-manager.php:322](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L322)
+- [src/wp-to-twitter-manager.php:325](https://github.com/joedolson/wp-to-twitter/blob/master/src/wp-to-twitter-manager.php#L325)
 ```php
 apply_filters( 'wpt_exclude_post_types', $exclusions )
 ```
